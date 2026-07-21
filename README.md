@@ -29,19 +29,23 @@ I like turning ideas into working applications with clean interfaces, useful fea
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-## Featured Projects
+## Featured Project
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [FLOU](https://github.com/SrDip12/FLOU) | Metamotivation app focused on building better personal systems. | TypeScript |
-| [FlouBackend](https://github.com/SrDip12/FlouBackend) | Backend foundation for the Flou ecosystem. | Python |
-| [metamotivation](https://github.com/SrDip12/metamotivation) | Motivation and personal growth app experiments. | JavaScript |
+### [Thread](https://github.com/SrDip12/Thread)
+
+Web app for project and task management, designed and led by me. Clean, focused UI built with TypeScript.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![License](https://img.shields.io/github/license/SrDip12/Thread?style=flat-square)
+![Stars](https://img.shields.io/github/stars/SrDip12/Thread?style=flat-square)
 
 ## GitHub Activity
 
 <div align="center">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SrDip12&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
+
+![Streak](https://streak-stats.demolab.com/?user=SrDip12&theme=transparent&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SrDip12&layout=compact&theme=transparent&hide_border=true)
 
